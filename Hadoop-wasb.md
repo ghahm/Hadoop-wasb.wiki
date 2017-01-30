@@ -6,7 +6,7 @@
    * (2) git clone git://github.com/Azure/azure-storage-java.git
    * (3) cd ./azure-storage-java/microsoft-azure-storage 
    * (4) sudo apt-get update
-   * (5) sudo apt-get install maven
+   * (5) sudo apt-get install maven & sudo apt-get install maven2
    * (6) cd ./azure-storage-java
    * (7) mvn compile 
 3. 
