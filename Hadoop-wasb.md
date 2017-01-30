@@ -9,5 +9,6 @@
    * (4) sudo apt-get update
    * (5) sudo apt-get install maven & sudo apt-get install maven2
    * (6) cd ./azure-storage-java
+   * (7) sudo ln -s /opt/bitnami/java/lib /opt/bitnami/lib (컴파일 에러 방지)
    * (7) mvn compile 
 3. /opt/bitnami/hadoop/etc/hadoop/core-site.xml 파일 수정
