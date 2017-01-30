@@ -7,6 +7,6 @@
    * (3) cd ./azure-storage-java/microsoft-azure-storage 
    * (4) sudo apt-get update
    * (5) sudo apt-get install maven
-   * (4) mvn 
-mvn compile
+   * (6) cd ./azure-storage-java
+   * (7) mvn compile 
 3. 
