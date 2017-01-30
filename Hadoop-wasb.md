@@ -3,10 +3,10 @@
    * https://github.com/Azure/azure-storage-java
    * Option 2: Source Via Git으로 설치
    * (1) git 설치
-     (2) git clone git://github.com/Azure/azure-storage-java.git
-     (3) cd ./azure-storage-java/microsoft-azure-storage
-     (4) sudo apt-get update
-     (5) sudo apt-get install maven
-     (4) mvn 
+   * (2) git clone git://github.com/Azure/azure-storage-java.git
+   * (3) cd ./azure-storage-java/microsoft-azure-storage 
+   * (4) sudo apt-get update
+   * (5) sudo apt-get install maven
+   * (4) mvn 
 mvn compile
 3. 
