@@ -13,3 +13,4 @@
    * (7) mvn compile 
 3. /opt/bitnami/hadoop/etc/hadoop/core-site.xml 파일 수정
 4. /opt/bitnami/hadoop/share/hadoop/tools/lib
+5. http://beadooper.com/?p=409
