@@ -1,0 +1,20 @@
+1. Azure Marketplace에서 Hadoop VM presented by Bitnami 생성하기
+   * 마켓 플레이스에서 Hadoop으로 검색
+   * Bitnami에서 제공한 VM 템플릿을 이용하여 VM 생성하기
+
+2. Azure Storage 관련 jar를 환경 변수로 등록하기
+   (1) cd /opt/bitnami/hadoop/etc/hadoop
+   (2) sudo vi hadoop-env.sh
+   (3) hadoop-env.sh 파일 맨 마지막에 아래 내용을 추가
+export HADOOP_CLASSPATH=$HADOOP_PREFIX/share/hadoop/tools/lib/hadoop-     azure2.7.3.jar:$HADOOP_PREFIX/share/hadoop/tools/lib/azure-storage-2.0.0.jar:$HADOOP_CLASSPATH
+
+3. Azure Storage Account Key 등록하기
+   (1) cd /opt/bitnami/hadoop/etc/hadoop
+   (2) sudo vi core-site.xml
+   (3) core-site.xml 파일 맨 마지막에 아래 내용을 추가
+<property>
+  <name>fs.azure.account.key.ghtestbigdatastacc.blob.core.windows.net</name>
+  <value>5EaUaaJKvYnoSEvjLDBdsBrghfygRecBvayWXiWM17RafPZNzxsIL/XuI1ZTWqnIg63CJJjBXd5k7n5lilOqJA==</value>
+</property>
+
+4. sudo /opt/bitnami/ctlscript.sh restart (restart)
