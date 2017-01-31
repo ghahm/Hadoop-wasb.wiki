@@ -19,3 +19,6 @@
 
 4. 재시작하기
    * sudo /opt/bitnami/ctlscript.sh restart
+
+5. 테스트하기
+   * hadoop fs -cat wasb://[Container Name]@[Storage Account Name].blob.core.windows.net/[Test File Name] | grep [Test Word] > [Target File Name] | hadoop fs -put -f [Target File Name] wasb://[Container Name]@[Storage Account Name].blob.core.windows.net/[Target File Name]
