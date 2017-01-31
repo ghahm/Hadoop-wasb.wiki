@@ -6,13 +6,13 @@
    * cd /opt/bitnami/hadoop/etc/hadoop
    * sudo vi hadoop-env.sh
    * hadoop-env.sh 파일 맨 마지막에 아래 내용을 추가
-export HADOOP_CLASSPATH=$HADOOP_PREFIX/share/hadoop/tools/lib/hadoop-     azure2.7.3.jar:$HADOOP_PREFIX/share/hadoop/tools/lib/azure-storage-2.0.0.jar:$HADOOP_CLASSPATH
+   * export HADOOP_CLASSPATH=$HADOOP_PREFIX/share/hadoop/tools/lib/hadoop-     azure2.7.3.jar:$HADOOP_PREFIX/share/hadoop/tools/lib/azure-storage-2.0.0.jar:$HADOOP_CLASSPATH
 
 3. Azure Storage Account Key 등록하기
    * cd /opt/bitnami/hadoop/etc/hadoop
    * sudo vi core-site.xml
    * core-site.xml 파일 맨 마지막 </configuration> 위에 내용을 추가
-<property>
+   * <property>
   <name>fs.azure.account.key.ghtestbigdatastacc.blob.core.windows.net</name>
   <value>5EaUaaJKvYnoSEvjLDBdsBrghfygRecBvayWXiWM17RafPZNzxsIL/XuI1ZTWqnIg63CJJjBXd5k7n5lilOqJA==</value>
 </property>
