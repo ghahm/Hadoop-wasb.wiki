@@ -11,7 +11,7 @@
 3. Azure Storage Account Key 등록하기
    * cd /opt/bitnami/hadoop/etc/hadoop
    * sudo vi core-site.xml
-   * core-site.xml 파일 맨 마지막 </configuration> 위에 내용을 추가
+   * core-site.xml 파일 맨 마지막 `</configuration>` 위에 내용을 추가
    * `<property>`
    * `<name>`fs.azure.account.key.[Storage Account Name].blob.core.windows.net`</name>`
    * `<value>`[Storage Account Key]`</value>`
