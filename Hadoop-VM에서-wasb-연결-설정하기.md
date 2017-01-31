@@ -13,9 +13,9 @@
    * sudo vi core-site.xml
    * core-site.xml 파일 맨 마지막 </configuration> 위에 내용을 추가
    * `<property>`
-  `<name>`fs.azure.account.key.[Storage Account Name].blob.core.windows.net`</name>`
-  `<value>`[Storage Account Key]`</value>`
-`</property>`
+   * `<name>`fs.azure.account.key.[Storage Account Name].blob.core.windows.net`</name>`
+   * `<value>`[Storage Account Key]`</value>`
+   * `</property>`
 
 4. 재시작하기
    * sudo /opt/bitnami/ctlscript.sh restart
