@@ -13,8 +13,8 @@
    * sudo vi core-site.xml
    * core-site.xml 파일 맨 마지막 </configuration> 위에 내용을 추가
    * <property>
-  <name>fs.azure.account.key.ghtestbigdatastacc.blob.core.windows.net</name>
-  <value>5EaUaaJKvYnoSEvjLDBdsBrghfygRecBvayWXiWM17RafPZNzxsIL/XuI1ZTWqnIg63CJJjBXd5k7n5lilOqJA==</value>
+  <name>fs.azure.account.key.[Storage Account Name].blob.core.windows.net</name>
+  <value>[Storage Account Key]</value>
 </property>
 
 4. 재시작하기
